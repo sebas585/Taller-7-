@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rick and Morty - Detalle</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Detalle del personaje</h1>
+        <p>Información completa obtenida desde la API</p>
+        <a href="../index.html" class="btn-volver">← Volver al inicio</a>
+    </header>
+
+    <main class="contenedor">
+        <div id="cargando" class="cargando" style="display: none;">Cargando información...</div>
+        <div id="error" class="error" style="display: none;"></div>
+
+        <section class="detalle-personaje" id="detallePersonaje">
+            
+        </section>
+
+        <section class="episodios">
+            <h2>Episodios donde aparece</h2>
+            <div id="gridEpisodios" class="grid-episodios">
+                
+            </div>
+        </section>  
+    </main>
+
+    <script src="../js/detalle.js"></script>
+</body>
+</html>

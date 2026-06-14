@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rick and Morty</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Rick and Morty API</h1>
+        <p>Listado de personajes consumiendo una API pública.</p>
+    </header>
+
+    <main class="contenedor">
+        <section class="filtros">
+            <input type="text" id="nombreBusqueda" placeholder="Buscar por nombre..." class="input-busqueda">
+            <select id="estadoSelect" class="select-estado">
+                <option value="">Todos los estados</option>
+                <option value="alive">Vivo</option>
+                <option value="dead">Muerto</option>
+                <option value="unknown">Desconocido</option>
+            </select>
+            <button id="btnBuscar" class="btn-buscar">Buscar</button>
+        </section>
+
+        <div id="cargando" class="cargando" style="display: none;">Cargando personajes...</div>
+        <div id="error" class="error" style="display: none;"></div>
+
+        <section id="gridPersonajes" class="grid-personajes">
+            
+        </section>
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
